@@ -1,1 +1,1 @@
-echo "def test_dummy(): assert True"
+echo 'def test_dummy(): assert True'
